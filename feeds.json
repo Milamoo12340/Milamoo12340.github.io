@@ -1,0 +1,342 @@
+{
+ "settings": {
+  "max_items_per_sector": 8,
+  "max_age_days": 45,
+  "google_news_edition": "hl=en-AU&gl=AU&ceid=AU:en",
+  "google_news_window": "30d"
+ },
+ "groups": [
+  {
+   "id": "defence",
+   "short": "DEFENCE",
+   "label": "Security & Defence",
+   "accent": "var(--military)"
+  },
+  {
+   "id": "world",
+   "short": "WORLD",
+   "label": "World Affairs & Conflict",
+   "accent": "var(--transport)"
+  },
+  {
+   "id": "resource",
+   "short": "RESOURCE",
+   "label": "Energy, Mining & Resources",
+   "accent": "var(--energy)"
+  },
+  {
+   "id": "finance",
+   "short": "FINANCE",
+   "label": "Finance & Funding",
+   "accent": "var(--finance)"
+  },
+  {
+   "id": "tech",
+   "short": "TECH",
+   "label": "Cyber, Telecom & Infrastructure",
+   "accent": "var(--cyber)"
+  },
+  {
+   "id": "law",
+   "short": "LAW/HEALTH",
+   "label": "Law, Health & Preparedness",
+   "accent": "var(--policy)"
+  }
+ ],
+ "sectors": [
+  {
+   "id": "military",
+   "group": "defence",
+   "tag": "AUKUS",
+   "label": "Military & AUKUS",
+   "news_query": "AUKUS OR \"HMAS Stirling\" OR \"Submarine Rotational Force\"",
+   "feeds": []
+  },
+  {
+   "id": "dow",
+   "group": "defence",
+   "tag": "DOW",
+   "label": "US Department of War",
+   "news_query": "\"Department of War\" OR Pentagon",
+   "feeds": [
+    "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10"
+   ]
+  },
+  {
+   "id": "nato",
+   "group": "defence",
+   "tag": "NATO",
+   "label": "NATO",
+   "news_query": "NATO summit OR \"NATO defence spending\" OR \"NATO exercise\" OR \"NATO eastern flank\"",
+   "feeds": []
+  },
+  {
+   "id": "drills",
+   "group": "defence",
+   "tag": "DRILLS",
+   "label": "Military Exercises & Drills",
+   "news_query": "\"military exercise\" OR \"Talisman Sabre\" OR RIMPAC OR \"joint exercise\" OR \"live-fire\"",
+   "feeds": []
+  },
+  {
+   "id": "sea",
+   "group": "defence",
+   "tag": "SEA",
+   "label": "Naval, Shipping & Ports",
+   "news_query": "naval OR \"shipping lane\" OR \"Strait of Hormuz\" OR \"Red Sea\" shipping OR \"port security\"",
+   "feeds": []
+  },
+  {
+   "id": "space",
+   "group": "defence",
+   "tag": "SPACE",
+   "label": "Space, Launch & Satellite",
+   "news_query": "\"Space Force\" OR \"military satellite\" OR \"space launch\" OR \"space defence\"",
+   "feeds": []
+  },
+  {
+   "id": "world",
+   "group": "world",
+   "tag": "WORLD",
+   "label": "World Affairs & Diplomacy",
+   "news_query": "summit OR treaty OR sanctions OR \"trade agreement\" diplomacy",
+   "feeds": [
+    "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+   ]
+  },
+  {
+   "id": "conflict",
+   "group": "world",
+   "tag": "CONFLICT",
+   "label": "Active Conflicts",
+   "news_query": "ceasefire OR Ukraine OR Gaza OR \"Taiwan Strait\" OR \"armed conflict\"",
+   "feeds": []
+  },
+  {
+   "id": "china",
+   "group": "world",
+   "tag": "CHINA",
+   "label": "China",
+   "news_query": "China military OR \"China export controls\" OR \"Taiwan Strait\" OR \"China Australia\" OR \"China trade\"",
+   "feeds": []
+  },
+  {
+   "id": "global",
+   "group": "world",
+   "tag": "G20/UN",
+   "label": "UN, G20 & BRICS",
+   "news_query": "G20 OR BRICS OR \"UN Security Council\" OR \"UN General Assembly\"",
+   "feeds": []
+  },
+  {
+   "id": "elections",
+   "group": "world",
+   "tag": "VOTE",
+   "label": "Elections & Political Change",
+   "news_query": "election OR \"electoral law\" OR \"election security\"",
+   "feeds": []
+  },
+  {
+   "id": "energy",
+   "group": "resource",
+   "tag": "ENERGY",
+   "label": "Energy Grid & Policy",
+   "news_query": "\"smart grid\" OR \"grid reliability\" OR \"energy security\" OR \"electricity grid\"",
+   "feeds": []
+  },
+  {
+   "id": "doe",
+   "group": "resource",
+   "tag": "DOE",
+   "label": "US Department of Energy",
+   "news_query": "\"Department of Energy\" (grid OR nuclear OR \"loan programs\" OR \"data center\")",
+   "feeds": []
+  },
+  {
+   "id": "mining",
+   "group": "resource",
+   "tag": "MINING",
+   "label": "Mining & Critical Minerals",
+   "news_query": "\"critical minerals\" OR \"rare earth\" OR lithium OR uranium mining agreement",
+   "feeds": []
+  },
+  {
+   "id": "food",
+   "group": "resource",
+   "tag": "FOOD",
+   "label": "Agriculture & Food Security",
+   "news_query": "\"food security\" OR \"farmland ownership\" OR \"agricultural land\" foreign ownership",
+   "feeds": []
+  },
+  {
+   "id": "water",
+   "group": "resource",
+   "tag": "WATER",
+   "label": "Water Security",
+   "news_query": "\"water security\" OR desalination OR \"water rights\" OR drought policy",
+   "feeds": []
+  },
+  {
+   "id": "finance",
+   "group": "finance",
+   "tag": "FIN",
+   "label": "Banking & Financial Law",
+   "news_query": "\"banking regulation\" OR \"financial stability\" OR \"capital controls\" OR \"bank resolution\"",
+   "feeds": []
+  },
+  {
+   "id": "cbank",
+   "group": "finance",
+   "tag": "CBANK",
+   "label": "Central Banks",
+   "news_query": "\"Federal Reserve\" OR \"Reserve Bank of Australia\" OR ECB OR \"Bank for International Settlements\"",
+   "feeds": [
+    "https://www.federalreserve.gov/feeds/press_all.xml",
+    "https://www.rba.gov.au/rss/rss-cb-media-releases.xml"
+   ]
+  },
+  {
+   "id": "digital",
+   "group": "finance",
+   "tag": "DIGITAL",
+   "label": "Tokenisation & Digital Assets",
+   "news_query": "tokenisation OR tokenization OR stablecoin regulation OR \"digital asset\" law OR CBDC",
+   "feeds": []
+  },
+  {
+   "id": "worldbank",
+   "group": "finance",
+   "tag": "WB/IMF",
+   "label": "World Bank & IMF",
+   "news_query": "\"World Bank\" OR IMF report OR lending",
+   "feeds": []
+  },
+  {
+   "id": "funding",
+   "group": "finance",
+   "tag": "FUNDING",
+   "label": "Government Funding & Investment",
+   "news_query": "government funding OR grant defence OR infrastructure OR AI OR \"sovereign wealth fund\" investment announced",
+   "feeds": []
+  },
+  {
+   "id": "cyber",
+   "group": "tech",
+   "tag": "CYBER",
+   "label": "Cyber & Digital Sovereignty",
+   "news_query": "cybersecurity \"critical infrastructure\" law OR \"digital ID\" OR \"sovereign cloud\"",
+   "feeds": [
+    "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "tech",
+   "tag": "AI",
+   "label": "AI Policy & Compute",
+   "news_query": "AI regulation OR \"AI safety\" OR \"AI data centre\" OR \"government AI\" policy",
+   "feeds": []
+  },
+  {
+   "id": "cables",
+   "group": "tech",
+   "tag": "CABLES",
+   "label": "Transatlantic & Subsea Cables",
+   "news_query": "\"subsea cable\" OR \"undersea cable\" OR \"transatlantic cable\" OR \"cable cut\"",
+   "feeds": []
+  },
+  {
+   "id": "telecom",
+   "group": "tech",
+   "tag": "NET",
+   "label": "Internet, Wi-Fi & Spectrum",
+   "news_query": "spectrum OR 5G OR 6G OR \"satellite internet\" OR \"internet outage\" OR Wi-Fi regulation",
+   "feeds": []
+  },
+  {
+   "id": "transport",
+   "group": "tech",
+   "tag": "LOGISTICS",
+   "label": "Transport & Logistics",
+   "news_query": "\"supply chain\" resilience law OR \"freight tracking\" OR \"strategic port\" OR \"rail infrastructure\"",
+   "feeds": []
+  },
+  {
+   "id": "policy",
+   "group": "law",
+   "tag": "LAW",
+   "label": "Emergency Powers & Legislation",
+   "news_query": "\"National Emergencies Act\" OR \"emergency powers\" OR \"protest law\" OR \"critical infrastructure act\"",
+   "feeds": [
+    "https://www.federalregister.gov/documents/search.rss?conditions[term]=%22national+emergency%22"
+   ]
+  },
+  {
+   "id": "bills",
+   "group": "law",
+   "tag": "BILLS",
+   "label": "Bills & Amendments",
+   "news_query": "\"bill passed\" OR \"bill introduced\" Congress OR Parliament security OR technology OR \"emergency powers\"",
+   "feeds": [
+    "https://www.congress.gov/rss/most-viewed-bills.xml"
+   ]
+  },
+  {
+   "id": "prep",
+   "group": "law",
+   "tag": "PREP",
+   "label": "Emergency Preparedness",
+   "news_query": "\"emergency preparedness\" OR \"civil defence\" OR stockpile OR \"emergency alert\" OR \"evacuation planning\"",
+   "feeds": []
+  },
+  {
+   "id": "hazards",
+   "group": "law",
+   "tag": "HAZARD",
+   "label": "Hazards & Disasters",
+   "news_query": "\"disaster declaration\" OR bushfire OR flood OR earthquake OR \"severe weather\" OR \"space weather\"",
+   "feeds": [
+    "https://www.gdacs.org/xml/rss.xml",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
+   ]
+  },
+  {
+   "id": "govres",
+   "group": "law",
+   "tag": "AGENCY",
+   "label": "Government Agencies & Registers",
+   "news_query": "DHS OR FEMA OR CISA notice OR \"Federal Register\"",
+   "feeds": [
+    "https://www.federalregister.gov/documents/search.rss?conditions[agencies][]=homeland-security-department"
+   ]
+  },
+  {
+   "id": "who",
+   "group": "law",
+   "tag": "WHO",
+   "label": "WHO & Health Security",
+   "news_query": "WHO \"pandemic agreement\" OR \"International Health Regulations\" OR outbreak",
+   "feeds": [
+    "https://www.who.int/rss-feeds/news-english.xml"
+   ]
+  },
+  {
+   "id": "trials",
+   "group": "law",
+   "tag": "TRIALS",
+   "label": "Medical & Bio Trials",
+   "news_query": "\"clinical trial\" OR \"gene therapy\" OR mRNA OR biosecurity",
+   "feeds": [
+    "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+   ]
+  },
+  {
+   "id": "pharma",
+   "group": "law",
+   "tag": "PHARMA",
+   "label": "Pharma & Drug Supply",
+   "news_query": "pharmaceutical OR \"drug supply\" OR \"vaccine approval\" OR TGA OR FDA",
+   "feeds": []
+  }
+ ]
+}
